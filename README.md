@@ -18,7 +18,7 @@ These are **SOZ** objects stored line by line in a file format with the ability 
 They are imported into **SOZ-LIVE** using the **I-SOZ** command.
 
 > Note:  
-> - As these files only store the arguments for each object they are an extremely compact file format.  
+> - As these files only store the arguments for each object they are extremely compact.  
 > - While being in text format - they are still easy to read and even edit in a text editor.  
 
 

@@ -1,0 +1,9 @@
+;SOZ;Ver:;2.0.0.BETA.3;
+("#X#1" "SZLPMacro-Equation" "Make" "" "Cirx" "(* (cos R) radius)" ("R" "RADIUS"))
+("#X#2" "SZLPMacro-Equation" "Make" "" "Ciry" "(* (sin r) radius)" ("R" "RADIUS"))
+("#X#3" "SZLPMacro-Equation" "Make" "" "Wave" "(* AMP (sin (* R FREQ)))" ("R" "AMP" "FREQ"))
+("#X#4" "SZLPMacro-Point" "Make" "" "CircleWave" "#X#1" "#X#2" "#X#3")
+("#X#5" "SZLPMacro-Points" "Make" "" "CircleWave" "#X#4" "R")
+("#X#6" "SZLPReals-FullCircleRadians" "Make" "" "120")
+("#X#7" "SZGEPoints-CircleWave" "Make" "" "1000" "500" "2" "#X#6" :VLAX-TRUE)
+("#X#8" "AcDb3dPolyline" "Make" "" NIL 1 "#X#7" :VLAX-FALSE 0)
